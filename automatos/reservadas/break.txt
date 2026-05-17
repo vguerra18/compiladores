@@ -1,0 +1,6 @@
+# Palavras reservadas
+->s0,b,s1
+s1,r,s2
+s2,e,s3
+s3,a,s4
+s4,k,s5*

@@ -1,0 +1,26 @@
+# Arquivos compilados
+*.o
+*.so
+*.a
+*.exe
+
+# Executáveis
+vinicius_mariano_lexico
+
+# Arquivos de backup
+*.bak
+*~
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Output
+output/
+*.out
+
+# Deps
+node_modules/
